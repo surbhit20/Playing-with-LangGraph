@@ -1,0 +1,14 @@
+[project]
+name = "langgraph-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.2.0",
+    "langchain-google-genai>=4.0.0",
+    "langgraph>=1.0.5",
+    "langsmith>=0.4.59",
+    "notebook>=7.5.0",
+    "python-dotenv>=1.2.1",
+]
